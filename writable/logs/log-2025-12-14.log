@@ -1,0 +1,1318 @@
+WARNING - 2025-12-14 01:35:29 --> [DEPRECATED] Passing lowercase HTTP method "get" is deprecated. Use uppercase HTTP method like "GET". in SYSTEMPATH\Router\RouteCollection.php on line 1026.
+ 1 SYSTEMPATH\Router\RouteCollection.php(1026): trigger_error('Passing lowercase HTTP method "get" is deprecated. Use uppercase HTTP method like "GET".', 16384)
+ 2 APPPATH\Config\Routes.php(28): CodeIgniter\Router\RouteCollection->match([...], 'kasir/editShift/(:num)', 'Admin::editShift/$1')
+ 3 SYSTEMPATH\Router\RouteCollection.php(799): CodeIgniter\Router\RouteCollection->{closure}(Object(CodeIgniter\Router\RouteCollection))
+ 4 APPPATH\Config\Routes.php(20): CodeIgniter\Router\RouteCollection->group('admin', Object(Closure))
+ 5 SYSTEMPATH\Router\RouteCollection.php(339): require('C:\\laragon\\www\\programkasir\\app\\Config\\Routes.php')
+ 6 SYSTEMPATH\CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 7 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2025-12-14 01:35:29 --> [DEPRECATED] Passing lowercase HTTP method "post" is deprecated. Use uppercase HTTP method like "POST". in SYSTEMPATH\Router\RouteCollection.php on line 1026.
+ 1 SYSTEMPATH\Router\RouteCollection.php(1026): trigger_error('Passing lowercase HTTP method "post" is deprecated. Use uppercase HTTP method like "POST".', 16384)
+ 2 APPPATH\Config\Routes.php(28): CodeIgniter\Router\RouteCollection->match([...], 'kasir/editShift/(:num)', 'Admin::editShift/$1')
+ 3 SYSTEMPATH\Router\RouteCollection.php(799): CodeIgniter\Router\RouteCollection->{closure}(Object(CodeIgniter\Router\RouteCollection))
+ 4 APPPATH\Config\Routes.php(20): CodeIgniter\Router\RouteCollection->group('admin', Object(Closure))
+ 5 SYSTEMPATH\Router\RouteCollection.php(339): require('C:\\laragon\\www\\programkasir\\app\\Config\\Routes.php')
+ 6 SYSTEMPATH\CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 7 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-14 01:39:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:40:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-14 09:40:24 --> ErrorException: Undefined array key "verifikasi"
+[Method: POST, Route: login/proses]
+in APPPATH\Controllers\Login.php on line 55.
+ 1 APPPATH\Controllers\Login.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "verifikasi"', 'C:\\laragon\\www\\programkasir\\app\\Controllers\\Login.php', 55)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->proses()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-14 01:40:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-14 01:40:42 --> mysqli_sql_exception: Table 'programkasir.supplier' doesn't exist in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COALESCE...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE...')
+#3 C:\laragon\www\programkasir\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE...', Array, false)
+#4 C:\laragon\www\programkasir\app\Controllers\Admin.php(58): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->dashboard()
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#7 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-12-14 01:40:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'programkasir.supplier' doesn't exist
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = :MONTH(tanggal_masuk):
+AND YEAR(tanggal_masuk) = :YEAR(tanggal_masuk):', [...], false)
+ 2 APPPATH\Controllers\Admin.php(58): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->dashboard()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 01:40:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'programkasir.supplier' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = \'12\'
+AND YEAR(tanggal_masuk) = \'2025\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = \'12\'
+AND YEAR(tanggal_masuk) = \'2025\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = :MONTH(tanggal_masuk):
+AND YEAR(tanggal_masuk) = :YEAR(tanggal_masuk):', [...], false)
+ 4 APPPATH\Controllers\Admin.php(58): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 01:40:42 --> [Caused by] mysqli_sql_exception: Table 'programkasir.supplier' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = \'12\'
+AND YEAR(tanggal_masuk) = \'2025\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = \'12\'
+AND YEAR(tanggal_masuk) = \'2025\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = \'12\'
+AND YEAR(tanggal_masuk) = \'2025\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE(SUM(qty * harga_beli), 0) AS total
+FROM `supplier`
+WHERE MONTH(tanggal_masuk) = :MONTH(tanggal_masuk):
+AND YEAR(tanggal_masuk) = :YEAR(tanggal_masuk):', [...], false)
+ 5 APPPATH\Controllers\Admin.php(58): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->dashboard()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-14 01:42:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:47:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:47:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:48:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:48:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:49:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:49:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:49:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:50:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:50:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:50:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:51:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:51:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:51:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:51:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:51:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:51:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:51:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:52:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:52:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:52:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:53:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:54:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:54:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:55:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:56:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:58:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 01:58:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-14 02:27:52 --> mysqli_sql_exception: Unknown column 'dt.qty' in 'field list' in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('\n        SELECT...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 C:\laragon\www\programkasir\app\Controllers\Admin.php(233): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2025-12-14 02:27:52 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dt.qty' in 'field list'
+[Method: GET, Route: admin/profit-barang]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 APPPATH\Controllers\Admin.php(233): CodeIgniter\Database\BaseConnection->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 02:27:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dt.qty' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ')
+ 3 APPPATH\Controllers\Admin.php(233): CodeIgniter\Database\BaseConnection->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 02:27:52 --> [Caused by] mysqli_sql_exception: Unknown column 'dt.qty' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ')
+ 4 APPPATH\Controllers\Admin.php(233): CodeIgniter\Database\BaseConnection->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            -- TOTAL RESTOCK
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            -- TOTAL TERJUAL
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            -- PROFIT
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY p.id_produk, p.kode_produk, p.nama_produk
+        ORDER BY profit DESC
+    ')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-14 02:45:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 02:56:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 02:57:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-14 02:58:28 --> mysqli_sql_exception: Unknown column 'dt.qty' in 'field list' in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('\n        SELECT...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('\n        SELECT...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('\n        SELECT...')
+#3 C:\laragon\www\programkasir\app\Controllers\Admin.php(226): CodeIgniter\Database\BaseConnection->query('\n        SELECT...')
+#4 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2025-12-14 02:58:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dt.qty' in 'field list'
+[Method: GET, Route: admin/profit]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 APPPATH\Controllers\Admin.php(226): CodeIgniter\Database\BaseConnection->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 02:58:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dt.qty' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ')
+ 3 APPPATH\Controllers\Admin.php(226): CodeIgniter\Database\BaseConnection->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 02:58:28 --> [Caused by] mysqli_sql_exception: Unknown column 'dt.qty' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ')
+ 4 APPPATH\Controllers\Admin.php(226): CodeIgniter\Database\BaseConnection->query('
+        SELECT 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk,
+
+            COALESCE(SUM(s.qty), 0) AS total_qty_restock,
+            COALESCE(SUM(s.qty * s.harga_beli), 0) AS total_modal,
+
+            COALESCE(SUM(dt.qty), 0) AS total_terjual,
+            COALESCE(SUM(dt.qty * dt.harga_jual), 0) AS total_penjualan,
+
+            (
+                COALESCE(SUM(dt.qty * dt.harga_jual), 0)
+                -
+                COALESCE(SUM(s.qty * s.harga_beli), 0)
+            ) AS profit
+
+        FROM produk p
+        LEFT JOIN supplier s 
+            ON s.id_produk = p.id_produk
+
+        LEFT JOIN detail_transaksi dt 
+            ON dt.id_produk = p.id_produk
+
+        LEFT JOIN transaksi t 
+            ON t.id_transaksi = dt.id_transaksi
+            AND t.status = \'selesai\'
+
+        GROUP BY 
+            p.id_produk,
+            p.kode_produk,
+            p.nama_produk
+
+        ORDER BY profit DESC
+    ')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-14 03:03:32 --> mysqli_sql_exception: Table 'programkasir.restock' doesn't exist in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('\n            SE...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('\n            SE...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('\n            SE...')
+#3 C:\laragon\www\programkasir\app\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('\n            SE...')
+#4 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2025-12-14 03:03:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'programkasir.restock' doesn't exist
+[Method: GET, Route: admin/profit]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 03:03:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'programkasir.restock' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 3 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 03:03:32 --> [Caused by] mysqli_sql_exception: Table 'programkasir.restock' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 4 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(r.qty), 0) AS total_qty_restock,
+                IFNULL(SUM(r.qty * r.harga_beli), 0) AS total_modal,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan,
+
+                (
+                    IFNULL(SUM(dt.subtotal), 0)
+                    - IFNULL(SUM(r.qty * r.harga_beli), 0)
+                ) AS profit
+
+            FROM produk p
+            LEFT JOIN restock r 
+                ON r.id_produk = p.id
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-14 03:05:25 --> mysqli_sql_exception: Unknown column 'p.id' in 'on clause' in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('\n            SE...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('\n            SE...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('\n            SE...')
+#3 C:\laragon\www\programkasir\app\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('\n            SE...')
+#4 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2025-12-14 03:05:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.id' in 'on clause'
+[Method: GET, Route: admin/profit]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 03:05:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 3 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 03:05:25 --> [Caused by] mysqli_sql_exception: Unknown column 'p.id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 4 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-14 03:05:26 --> mysqli_sql_exception: Unknown column 'p.id' in 'on clause' in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('\n            SE...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('\n            SE...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('\n            SE...')
+#3 C:\laragon\www\programkasir\app\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('\n            SE...')
+#4 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2025-12-14 03:05:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.id' in 'on clause'
+[Method: GET, Route: admin/profit]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 03:05:26 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'p.id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 3 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 03:05:26 --> [Caused by] mysqli_sql_exception: Unknown column 'p.id' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 4 APPPATH\Controllers\Admin.php(225): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                p.kode_produk,
+                p.nama_produk,
+
+                IFNULL(SUM(dt.jumlah), 0) AS total_terjual,
+                IFNULL(SUM(dt.subtotal), 0) AS total_penjualan
+
+            FROM produk p
+            LEFT JOIN detail_transaksi dt 
+                ON dt.id_produk = p.id
+            GROUP BY p.id
+            ORDER BY p.nama_produk ASC
+        ')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-12-14 03:06:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/profit_barang.php"
+[Method: GET, Route: admin/profit]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/profit_barang.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/profit_barang', [], true)
+ 3 APPPATH\Controllers\Admin.php(240): view('admin/profit_barang', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->profitBarang()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-12-14 03:14:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 03:14:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 03:14:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 03:14:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-14 03:15:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

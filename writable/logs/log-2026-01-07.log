@@ -1,0 +1,64 @@
+DEBUG - 2026-01-07 12:33:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-07 20:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-07 12:33:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-07 12:33:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-01-07 12:39:17 --> ErrorException: Undefined array key "asal_pt"
+[Method: GET, Route: admin/restock]
+in APPPATH\Views\admin\restock.php on line 45.
+ 1 APPPATH\Views\admin\restock.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "asal_pt"', 'C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php', 45)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/restock', [], true)
+ 5 APPPATH\Controllers\Admin.php(416): view('admin/restock', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->restock()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-07 12:43:42 --> ErrorException: Undefined array key "asal_pt"
+[Method: GET, Route: admin/restock]
+in APPPATH\Views\admin\restock.php on line 45.
+ 1 APPPATH\Views\admin\restock.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "asal_pt"', 'C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php', 45)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/restock', [], true)
+ 5 APPPATH\Controllers\Admin.php(416): view('admin/restock', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->restock()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-07 12:46:39 --> ErrorException: Undefined array key "asal_pt"
+[Method: GET, Route: admin/restock]
+in APPPATH\Views\admin\restock.php on line 45.
+ 1 APPPATH\Views\admin\restock.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "asal_pt"', 'C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php', 45)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/restock', [], true)
+ 5 APPPATH\Controllers\Admin.php(416): view('admin/restock', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->restock()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-07 12:47:58 --> ErrorException: Undefined array key "asal_pt"
+[Method: GET, Route: admin/restock]
+in APPPATH\Views\admin\restock.php on line 45.
+ 1 APPPATH\Views\admin\restock.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "asal_pt"', 'C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php', 45)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\laragon\\www\\programkasir\\app\\Views\\admin\\restock.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/restock', [], true)
+ 5 APPPATH\Controllers\Admin.php(416): view('admin/restock', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->restock()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-07 12:53:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-07 12:53:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-07 12:59:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-07 12:59:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

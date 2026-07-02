@@ -1,0 +1,220 @@
+DEBUG - 2025-11-29 12:30:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:30:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:30:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:46:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:46:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:46:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:46:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:47:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:49:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:49:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:54:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:54:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 12:55:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 13:00:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 13:00:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 13:02:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 13:02:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 13:04:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-29 13:21:39 --> mysqli_sql_exception: Unknown column 'tanggal_restock' in 'where clause' in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(qty ...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(qty ...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(qty ...')
+#3 C:\laragon\www\programkasir\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty ...', Array, false)
+#4 C:\laragon\www\programkasir\app\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#7 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-11-29 13:21:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tanggal_restock' in 'where clause'
+[Method: GET, Route: admin/laporan]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = :MONTH(tanggal_restock):
+AND YEAR(tanggal_restock) = :YEAR(tanggal_restock):', [...], false)
+ 2 APPPATH\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-29 13:21:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tanggal_restock' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = \'11\'
+AND YEAR(tanggal_restock) = \'2025\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = \'11\'
+AND YEAR(tanggal_restock) = \'2025\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = :MONTH(tanggal_restock):
+AND YEAR(tanggal_restock) = :YEAR(tanggal_restock):', [...], false)
+ 4 APPPATH\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-29 13:21:39 --> [Caused by] mysqli_sql_exception: Unknown column 'tanggal_restock' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = \'11\'
+AND YEAR(tanggal_restock) = \'2025\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = \'11\'
+AND YEAR(tanggal_restock) = \'2025\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = \'11\'
+AND YEAR(tanggal_restock) = \'2025\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal_restock) = :MONTH(tanggal_restock):
+AND YEAR(tanggal_restock) = :YEAR(tanggal_restock):', [...], false)
+ 5 APPPATH\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-11-29 13:23:18 --> mysqli_sql_exception: Unknown column 'tanggal' in 'where clause' in C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\programkasir\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(qty ...', 0)
+#1 C:\laragon\www\programkasir\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(qty ...')
+#2 C:\laragon\www\programkasir\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(qty ...')
+#3 C:\laragon\www\programkasir\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty ...', Array, false)
+#4 C:\laragon\www\programkasir\app\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\programkasir\system\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+#6 C:\laragon\www\programkasir\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+#7 C:\laragon\www\programkasir\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\programkasir\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\programkasir\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\programkasir\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-11-29 13:23:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tanggal' in 'where clause'
+[Method: GET, Route: admin/laporan]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = :MONTH(tanggal):
+AND YEAR(tanggal) = :YEAR(tanggal):', [...], false)
+ 2 APPPATH\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-29 13:23:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tanggal' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = \'11\'
+AND YEAR(tanggal) = \'2025\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = \'11\'
+AND YEAR(tanggal) = \'2025\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = :MONTH(tanggal):
+AND YEAR(tanggal) = :YEAR(tanggal):', [...], false)
+ 4 APPPATH\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-29 13:23:18 --> [Caused by] mysqli_sql_exception: Unknown column 'tanggal' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = \'11\'
+AND YEAR(tanggal) = \'2025\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = \'11\'
+AND YEAR(tanggal) = \'2025\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = \'11\'
+AND YEAR(tanggal) = \'2025\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT SUM(qty * harga_beli) AS total_pengeluaran
+FROM `supplier`
+WHERE MONTH(tanggal) = :MONTH(tanggal):
+AND YEAR(tanggal) = :YEAR(tanggal):', [...], false)
+ 5 APPPATH\Controllers\Admin.php(101): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-11-29 13:25:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-29 13:40:42 --> ErrorException: Undefined variable $builder
+[Method: GET, Route: admin/laporan]
+in APPPATH\Controllers\Admin.php on line 73.
+ 1 APPPATH\Controllers\Admin.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $builder', 'C:\\laragon\\www\\programkasir\\app\\Controllers\\Admin.php', 73)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-29 13:41:29 --> ErrorException: Undefined variable $builder
+[Method: GET, Route: admin/laporan]
+in APPPATH\Controllers\Admin.php on line 73.
+ 1 APPPATH\Controllers\Admin.php(73): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $builder', 'C:\\laragon\\www\\programkasir\\app\\Controllers\\Admin.php', 73)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-29 13:49:15 --> CodeIgniter\Pager\Exceptions\PagerException: "Pagers/tailwind" is not a valid Pager template.
+[Method: GET, Route: admin/laporan]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('Pagers/tailwind')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('laporan', 'Pagers/tailwind')
+ 3 APPPATH\Views\admin\laporan.php(54): CodeIgniter\Pager\Pager->links('laporan', 'Pagers/tailwind')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\laragon\\www\\programkasir\\app\\Views\\admin\\laporan.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/laporan', [], true)
+ 7 APPPATH\Controllers\Admin.php(160): view('admin/laporan', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-11-29 13:52:29 --> CodeIgniter\Pager\Exceptions\PagerException: "tailwind" is not a valid Pager template.
+[Method: GET, Route: admin/laporan]
+in SYSTEMPATH\Pager\Pager.php on line 124.
+ 1 SYSTEMPATH\Pager\Pager.php(124): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate('tailwind')
+ 2 SYSTEMPATH\Pager\Pager.php(87): CodeIgniter\Pager\Pager->displayLinks('laporan', 'tailwind')
+ 3 APPPATH\Views\admin\laporan.php(54): CodeIgniter\Pager\Pager->links('laporan', 'tailwind')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\laragon\\www\\programkasir\\app\\Views\\admin\\laporan.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('admin/laporan', [], true)
+ 7 APPPATH\Controllers\Admin.php(160): view('admin/laporan', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->laporan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
